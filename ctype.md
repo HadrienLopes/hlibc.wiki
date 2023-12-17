@@ -1,1 +1,1 @@
-ctype library
+Dig deep into the system with the ctype library implementation.
